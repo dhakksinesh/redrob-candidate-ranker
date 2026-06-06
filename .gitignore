@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+.venv/
+.streamlit/secrets.toml
+
+# Large dataset files
+dataset/candidates.jsonl
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,46 @@
+team_name: "dhakksinesh"
+
+primary_contact:
+  name: "Dhakksinesh A"
+  email: "dhakksinesh@gmail.com"
+  phone: "+91-9868039265"
+
+team_members:
+  - name: "Dhakksinesh A"
+    email: "dhakksinesh@gmail.com"
+    role: "Software Engineer"
+
+github_repo: "https://github.com/dhakksinesh/redrob-candidate-ranker/"
+sandbox_link: "https://redrob-candidate-ranker-dkxy.streamlit.app/"
+reproduce_command: "python rank.py --candidates ./dataset/candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Asus ROG Zephyrus G14"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.13"
+  os: "Windows"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Gemini"
+
+ai_usage_summary: |
+  Used AI coding assistant (Gemini) to implement the Streamlit UI and documentation.
+  No candidate data is sent to any hosted LLM during ranking (100% offline).
+
+methodology_summary: |
+  An offline, deterministic hybrid ranking system equipped with:
+  1. Strict logical contradiction validators to detect and fully disqualify synthetic 'honeypot' candidate profiles (e.g. experience at a company before its founding, impossible skill/role durations, expert skills with zero experience).
+  2. Advanced heuristic filters penalizing pure academic researchers (no corporate shipping), LangChain-only wrappers (lacking core ML/NLP foundations), non-coding senior leads (no code in 18 months), and consulting-firm service backgrounds.
+  3. Integration of behavioral activity and logistics signals as scoring multipliers.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
